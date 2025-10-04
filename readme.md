@@ -77,10 +77,10 @@
     ```
 
 - #### Edit an existing Google Sheets Spreadsheet
-1. Copy the service account email and shared the Spreadsheet with the service account email.
+1. Copy the service account email and share the Spreadsheet with the service account email using Google Sheet UI.
 2. Copy the Spreadsheet ID from the sheets URL.
-3. Update or Append data into the sheet.
-4. Define the readRange. e.g "Sheet1!A1:D1"  ... Read Google sheets API docs
+3. Define the readRange. e.g "Sheet1!A1:D1"  ... Read Google sheets API docs
+4. Update or Append data into the sheet.
     ```go
     // Access a specific spreadsheet
 	spreadsheetId := "spreadsheet-ID"
